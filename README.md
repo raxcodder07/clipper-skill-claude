@@ -48,7 +48,7 @@ This project is based on **[op7418/Youtube-clipper-skill](https://github.com/op7
 ### Option 1: npx skills (Recommended)
 
 ```bash
-npx skills add https://github.com/rax07/stream-clipper-skill
+npx skills add https://github.com/raxcodder07/clipper-skill-claude
 ```
 
 This command will automatically install the skill to `~/.claude/skills/stream-clipper/`.
@@ -56,8 +56,8 @@ This command will automatically install the skill to `~/.claude/skills/stream-cl
 ### Option 2: Manual Installation
 
 ```bash
-git clone https://github.com/rax07/stream-clipper-skill.git
-cd stream-clipper-skill
+git clone https://github.com/raxcodder07/clipper-skill-claude.git
+cd clipper-skill-claude
 bash install_as_skill.sh
 ```
 
@@ -202,7 +202,7 @@ For full configuration options, see [.env.example](.env.example).
 ## Contributing
 
 Contributions are welcome! Please:
-- Report bugs via [GitHub Issues](https://github.com/rax07/stream-clipper-skill/issues)
+- Report bugs via [GitHub Issues](https://github.com/raxcodder07/clipper-skill-claude/issues)
 - Submit feature requests
 - Open pull requests for improvements
 
@@ -228,7 +228,7 @@ Copyright (c) 2026 rax07
 
 <div align="center">
 
-**Made with ❤️ by [op7418](https://github.com/op7418) and [rax07](https://github.com/rax07)**
+**Made with ❤️ by [op7418](https://github.com/op7418) and [raxcodder07](https://github.com/raxcodder07)**
 
 If this skill helps you, please give it a ⭐️
 
